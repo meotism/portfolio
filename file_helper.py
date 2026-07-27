@@ -133,47 +133,51 @@ Experience = [[":violet[Skylink Group] | Technology Solutions", "Software Engine
 #      'project2':[HEADER, CONTENT]
 #      ...}
 
-Projects = {  1: [":violet[Thư Viện Môi Trường] | Environmental Information Portal",
+Projects = {  1: [":orange[Tam Phong] | Industrial Piping Corporate Website",
+                  """
+             :grey[**Tech stack:**] HTML5, CSS3, Vanilla JavaScript, Leaflet, OpenStreetMap, Web3Forms, hCaptcha, JSON-LD, PWA, SEO, Python, Pillow, Vercel
+              """],
+              2: [":violet[Thư Viện Môi Trường] | Environmental Information Portal",
                   """
              :grey[**Tech stack:**] WordPress, PHP, DNS, cpanel, design UI/content
               """],
-              2: [":red[Quan Ly Chi Tieu] | Smart Group Expense Management Web App",
+              3: [":red[Quan Ly Chi Tieu] | Smart Group Expense Management Web App",
                   """
              :grey[**Tech stack:**] Next.js, React, TypeScript, Tailwind CSS, Supabase, Upstash Redis, Recharts, Zod, Nodemailer, Playwright, Zalo Bot
               """],
-              3: [":green[F&B Multi-channel] | Multi-channel Food & Beverage Order Management",
+              4: [":green[F&B Multi-channel] | Multi-channel Food & Beverage Order Management",
                   """
              :grey[**Tech stack:**] JavaScript, HTML, CSS, TypeScript, PLpgSQL, Supabase, Vercel Cron, Playwright, Service Workers
               """],
-              4: [":blue[Bomb IT 3D] | Interactive 3D Game Demo with Three.js",
+              5: [":blue[Bomb IT 3D] | Interactive 3D Game Demo with Three.js",
                   """
              :grey[**Tech stack:**] JavaScript, CSS, HTML, Three.js, WebGL
               """],
-              5: [":red[Cap cuu cuu ho] | Simulation SOS Emergency Vietnam map system",
+              6: [":red[Cap cuu cuu ho] | Simulation SOS Emergency Vietnam map system",
                   """
              :grey[**Tech stack:**] Python, Flask, OSM, Google S2, HTML, Shell, batchfile
               """],
-              6: [':green[English Flashcard] | Application learn vocabulary English',
+              7: [':green[English Flashcard] | Application learn vocabulary English',
             """
             :grey[**Tech stack:**] Python, Flask, HTML, css, javascript, batchfile
             """],
-              7:[":blue[Phi's] | Chatbot Assistant Website",
+              8:[":blue[Phi's] | Chatbot Assistant Website",
               """
              :grey[**Tech stack:**] Python, Streamlit, Hugging Face, SpeechRecognition, TOML
               """],
-              8:[":orange[Review University] | Website rating of universities in Vietnam",
+              9:[":orange[Review University] | Website rating of universities in Vietnam",
                 """
                 :grey[**Tech stack:**] Python, flask, Machine Learning, beautiful soup, Jupyter Notebook
                 """],
-              9:[":green[Swiftlet's Nest Anh Xuan] | Advertising website",
+              10:[":green[Swiftlet's Nest Anh Xuan] | Advertising website",
             """
             :grey[**Tech stack:**] wordpress, cpanel, DNS, LAMP server, design UI/content
             """],
-              10:[":red[Jitsi's] | Video Conference meeting",
+              11:[":red[Jitsi's] | Video Conference meeting",
             """
             :grey[**Tech stack:**] Jitsi open source, EC2, certbot, crontab, bash, duckdns, https
             """],
-              11:[':blue[Meotism] | My portfolio',
+              12:[':blue[Meotism] | My portfolio',
             """
             :grey[**Tech stack:**] Python, Streamlit, html, css
             """]
