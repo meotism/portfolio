@@ -80,7 +80,9 @@ Experience = [[":violet[Skylink Group] | Technology Solutions", "Software Engine
                 - Established CI/CD pipelines and containerization workflows with Docker, ensuring automated testing and zero-downtime deployments
               - :grey[**Tech stack:**] Argo-CD, Google Cloud Run, Docker, GCP, Python, Go, CI/CD, PostgreSQL, Redis, gRPC, Microservices, Git, NestJS, BigQuery, Firestore, RevenueCat, Chart.js, WebSocket
               """,
-            "https://skylink.vn/", "", ""],
+            "https://skylink.vn/",
+            "https://apps.apple.com/vn/app/magicswap-photo-editor-ai/id6504757719",
+            "https://play.google.com/store/apps/details?id=com.skylinklabs.magicswap"],
             [":red[BaseBS] | CRM Platform", "Software Engineer",  "Base Business Solution",
               "Mar 2025 – Dec 2025", "HCMC, VN",
               """
