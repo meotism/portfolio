@@ -45,8 +45,7 @@ github_logo = '''
 # personal info (for main page) --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 info = {'brief':
               """    
-                Hi, my name's Tuan, aka Meotism. I have more than five years of experience as a Software Developer, \
-                  primarily focusing on backend development using programming languages such as Python, Go, and C#.\
+                Hi, my name's Tuan, aka Meotism. I'm a Software Engineer focused on building scalable and reliable backend systems across Healthcare, Payment, CRM, and Technology Solutions.\
                     I have been consistently evaluated by those around me as a responsible person who is always committed to self-improvement. \
                       My interests include reading news, IT blogs, and listening to podcasts to stay updated on the latest technologies\
                         and trends happening worldwide, which allows me to quickly adapt to new advancements. \
@@ -202,7 +201,7 @@ Certifications = [
 ]
 
 # Contacts --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-phone = "0935724391"
+phone = "935724391"
 email = "tranngoctuan391@gmail.com"
 linkedin_link = "www.linkedin.com/in/meotism"
 github_link = "https://github.com/meotism"
