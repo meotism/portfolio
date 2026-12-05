@@ -75,15 +75,13 @@ Experience = [[":violet[Skylink Group] | MagicSwap AI", "Software Engineer",  "S
               - :grey[**Description:**] MagicSwap is an AI photo and video editor on iOS, Android and web, built by Skylink Group
               - :grey[**Responsibilities:**] I am responsible for the AI generation backend, billing integrations, BI tooling and DevOps
 
-                - Architected and deployed cloud-native services on GCP (Cloud Run, Firebase Cloud Functions) and Kubernetes (on-premise, AWS EKS) with Argo-CD GitOps and GitLab CI; built backend services in Python, TypeScript and NestJS on PostgreSQL, Redis, Firestore and BigQuery, with gRPC-based inter-service communication
-                - Built the multi-provider AI generation pipeline behind the MagicSwap mobile and web apps: multi-step image/video templates across fal.ai, Gemini, OpenAI Images, Kling, Seedance and Higgsfield, governed by a versioned model-catalog contract shared by Cloud Functions, the CMS and an internal Media Tools studio; onboarded 40+ models
-                - Led model migrations ahead of provider shutdowns (Gemini 2.5 Flash Image to 3.1 / 3.1 Lite, gpt-image-1 to GPT Image 2) and compared candidates on cost, runtime, safety-filter fail rate and aspect-ratio support for content-team review
-                - Hardened pipeline reliability and spend: idempotent provider submits to prevent double charging, no-retry rules for invalid-input errors, request tracing, emulator-based CI tests, a multi-provider AI cost ledger and per-user AI quota enforcement
-                - Integrated RevenueCat for mobile and web billing (one webhook per environment, product sync, anonymous-to-registered user merge via Cloud Tasks, trial and credit rules), Adjust attribution events and transactional email on AWS SES; built a market-based Home recommendation service on BigQuery and GA4 data
-                - Developed MagicSwap Hub, an internal BI portal (Next.js, Flask, BigQuery) covering user acquisition, funnel, cohort retention, monetization, ASO and AI cost, with a natural-language "Ask" assistant and an MCP server exposing governed metrics to AI agents
-                - Owned billing and DevOps operations: detected through billing alerts that an SDK credential was exposed via the app, rotated provider keys, rolled out Firebase App Check, renewed certificates, and reduced object storage and CDN cost with dedicated buckets
-                - Self-hosted Wan 2.2 Animate on an on-premise RTX 4090 Kubernetes cluster; presented internal AI tooling to creative and content teams and supported web and mobile teams on sync/async generation flows
-              - :grey[**Tech stack:**] TypeScript, Python, Firebase Cloud Functions, Firestore, BigQuery, Next.js, NestJS, Flask, Django, PostgreSQL, Redis, gRPC, fal.ai, Gemini (Vertex AI), OpenAI Images, RevenueCat, Adjust, GCP, Cloud Run, Cloud Tasks, AWS (EKS, SES), Kubernetes, Argo-CD, GitLab CI, Docker, MCP, Playwright
+                - Architected and deployed cloud-native backend services on GCP and Kubernetes with Argo-CD GitOps and GitLab CI, using Python, TypeScript, PostgreSQL, Redis, Firestore and BigQuery
+                - Built a multi-provider generative AI pipeline for image and video features on mobile and web, with a versioned model catalog shared across backend, CMS and internal tools; onboarded 40+ models and led migrations ahead of provider deprecations
+                - Improved pipeline reliability and cost control with idempotent submissions, error-aware retries, request tracing, an AI cost ledger and per-user quotas 
+                - Integrated RevenueCat subscription billing for mobile and web, attribution events and transactional email; built a market-based recommendation service on BigQuery
+                - Developed an internal BI portal (Next.js, Flask, BigQuery) for acquisition, retention, monetization and AI cost analytics, with a natural-language assistant and an MCP server for AI agents
+                - Owned cloud billing and DevOps operations: detected an exposed SDK credential through billing alerts, rotated keys, enforced Firebase App Check and reduced storage and CDN costs
+              - :grey[**Tech stack:**] Python, TypeScript, Firebase Cloud Functions, Firestore, BigQuery, PostgreSQL, Redis, Next.js, NestJS, Flask, gRPC, GCP, AWS, Kubernetes, Argo-CD, GitLab CI, Docker, RevenueCat, fal.ai, Gemini, OpenAI, MCP
               """,
             "https://skylink.vn/",
             "https://apps.apple.com/vn/app/magicswap-photo-editor-ai/id6504757719",
