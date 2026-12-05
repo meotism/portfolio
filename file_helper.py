@@ -56,21 +56,18 @@ info = {'brief':
         'study':'Ho Chi Minh City University of Science',
         'location':'HCMC, VietNam',
         'interest':'Reading news, books, and IT blogs along with cooking and playing sports such as badminton, football, ping pong, etc',
-        'skills':['Python','Go','C#','Docker','bash','Echo', 'Django',
-                  'Microservices','Monolithic','Console','WSGI','nginx','MongoDB',
-                  'PostgreSQL','MySQL','mqtt','Crontab','Git','SSO','flask',
-                  'Webhook', 'Sentry','Redis','Swagger','REST APIs',
-                  'EC2', 'S3', 'Smtp', 'Firebase', 'Celery',
-                  'GCP', 'Cloud Run', 'Argo-CD', 'NestJS', 'Firestore',
-                  'BigQuery', 'Supabase', 'RevenueCat', 'WebSocket', 'WebRTC',
-                  'TypeScript', 'Next.js', 'Kubernetes', 'GitLab CI', 'Cloud Functions',
-                  'fal.ai', 'Gemini', 'OpenAI API', 'MCP', 'Playwright']
+        'skills':['Python', 'Go', 'C#', 'TypeScript', 'Flask', 'Django', 'NestJS', 'Next.js', 'React', 'Echo',
+                   'SQLAlchemy', 'Celery', 'Pandas', 'Streamlit', 'MongoDB', 'PostgreSQL', 'MySQL', 'Oracle',
+                   'Supabase', 'Firestore', 'BigQuery', 'Redis', 'Elasticsearch', 'GCP', 'Cloud Run',
+                   'Cloud Functions', 'AWS', 'Firebase', 'Kubernetes', 'Docker', 'Argo-CD', 'GitLab CI', 'Nginx',
+                   'gRPC', 'REST APIs', 'MQTT', 'SSO', 'Swagger', 'Sentry', 'Bash', 'Microservices', 'fal.ai',
+                   'Gemini', 'OpenAI API', 'RevenueCat', 'MCP', 'Playwright', 'Git', 'CI/CD', 'Linux']
         }
 # Experience --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 #[[header, subheader, date, location, content, link, link_url], [...], etc.]
 
 Experience = [[":violet[Skylink Group] | MagicSwap AI", "Software Engineer",  "Skylink Group",
-              "Dec 2025 – Now", "HCMC, VN",
+              "Dec 2025 – Present", "HCMC, VN",
               """
               - :grey[**Description:**] MagicSwap is an AI photo and video editor on iOS, Android and web, built by Skylink Group
               - :grey[**Responsibilities:**] I am responsible for the AI generation backend, billing integrations, BI tooling and DevOps
@@ -90,21 +87,26 @@ Experience = [[":violet[Skylink Group] | MagicSwap AI", "Software Engineer",  "S
               "Mar 2025 – Dec 2025", "HCMC, VN",
               """
               - :grey[**Description:**] The product has some feature: Call center, Knownledge base, Report, Loyalty, etc to support customers in optimizing management processes and developing features and features for customer care services
-              - :grey[**Responsibilities:**] I was responsible for handle Migrated three billion records purchase order and bill data, implement Loyalty service
+              - :grey[**Responsibilities:**]
 
-                - Wrote tools troubleshooting MongoDB systems to support add/remove various types of indexes, monitor slow query and config setting tools
-                - Implement and maintain features: call-center to catch missed call interaction and create tasks for agency, action log, daily user activities, workflow,,...
-                - Maintain and optimize the pipeline mongodb and API reports help reduce running time by 30%, tracking user activities in Report service, enhance supports generating time series reports
-                - Integration feature history update article KnowledgeBase
-              - :grey[**Tech stack:**] Django, Celery, Docker, daphne, MongoDB, pandas, marshmallow, threading, podman, Redis, Postman, Gitlab, SMTP, MSSQL, Monstache, Elasticsearch
+                - Migrated 3 billion purchase-order and bill records and implemented the Loyalty service
+                - Built MongoDB troubleshooting tools to add and remove indexes, monitor slow queries and manage configuration settings
+                - Implemented and maintained call-center features that capture missed-call interactions and create agent tasks, plus action logs, daily user activity tracking and workflows
+                - Optimized MongoDB aggregation pipelines and report APIs, reducing run time by 30%, and added user-activity tracking and time-series reports to the Report service
+                - Added article update history to the Knowledge Base service
+              - :grey[**Tech stack:**] Django, Celery, Docker, daphne, MongoDB, pandas, marshmallow, threading, podman, Redis, Postman, GitLab, SMTP, MSSQL, Monstache, Elasticsearch
               """,
             "https://www.basebs.com/", "", ""],
             [":green[Metadoc] | Healthcare Platform", "Software Engineer",  "FPT Corporation",
               "Mar 2023 – Feb 2025", "HCMC, VN",  
               """  
               - :grey[**Description:**] The application has a duty to bring healthcare to every home including urban and remote areas and that is a Family Doctor Program
-              - :grey[**Responsibilities:**] I was responsible for handling some services such as: live chat service, telehealth service, third-party service, chatbot service, newsfeed service, notification service, internal request service,...Moreover, I used JavaScript to support Frontend configuration and run push notification, process the task of recording the appointment. Specifically, I mention technical tasks, such as coding, debugging, designing architecture, optimizing performance, writing technical documents, researching new technology, etc
-              - :grey[**Tech stack:**] Python, Flask, mqtt, Redis, nginx, consult, uWSGI, NodeJS, MongoDB, Webhook, SSO, PostgreSQL, Gitlab, Firebase, Docker, Docker Compose, S3, Crontab
+              - :grey[**Responsibilities:**]
+
+                - Developed a workflow system for patient treatment booking, health profile management and visualization of health and activity data to support diagnosis, reducing medical examination time by 30% and increasing participants by 1.2 times
+                - Designed and implemented database schemas, backend services and APIs with tests, serving about 2,000 requests per day
+                - Integrated third-party services (Garmin, Zalo, Facebook, Agora, Foxpay) and optimized workflows, reducing bugs and improving efficiency by 20%
+              - :grey[**Tech stack:**] Python, Flask, MQTT, Redis, nginx, Consul, uWSGI, NodeJS, MongoDB, Webhook, SSO, PostgreSQL, GitLab, Firebase, Docker, Docker Compose, Crontab, Postman, SMTP, minIO
               """,  
             "https://metadoc.vn/",
             "https://apps.apple.com/vn/app/metadoc/id6446609399",
@@ -113,8 +115,12 @@ Experience = [[":violet[Skylink Group] | MagicSwap AI", "Software Engineer",  "S
               "Jun 2022 – Mar 2023", "HCMC, VN", 
               """
               - :grey[**Description:**] The service assistance in assignment tasks management and employee work, widely notified and easy communication, optimize the management process of clinics and hospitals more effectively
-              - :grey[**Responsibilities:**] Collaborate with teammates and communicate with clients to clarify business use case, develop the frameworks and modules of the system. Prepare documents and technical guide for new developers joining the team
-              - :grey[**Tech stack:**] Go, Echo, Sentry, Firebase, Redis, SMTP, Swagger, MySQL, Github, Docker, Docker Compose, bash, S3, Crontab
+              - :grey[**Responsibilities:**]
+
+                - Integrated in-app messaging, email and push notification services for clinic operations, enabling broadcast announcements and faster task assignment and improving performance by 25%
+                - Mentored new team members, conducted code reviews and refactored code, cutting code lines and file storage by 10%
+                - Collaborated with teammates and clients to clarify business use cases and recommended cost-effective solutions
+              - :grey[**Tech stack:**] Go, Echo, Sentry, Firebase, Redis, AWS SES, Swagger, MySQL, GitHub, Docker, Docker Compose, bash, S3, Crontab
               """,
              "https://medipathy.doctorsfile.jp/",
             "https://apps.apple.com/jp/app/%E3%83%89%E3%82%AF%E3%82%BF%E3%83%BC%E3%82%BA-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB-%E3%83%A1%E3%83%87%E3%82%A3%E3%83%91%E3%82%B7%E3%83%BC-medipathy/id1668323663",
@@ -123,8 +129,11 @@ Experience = [[":violet[Skylink Group] | MagicSwap AI", "Software Engineer",  "S
               "Oct 2021 – Jan 2022", "HCMC, VN", 
               """
               - :grey[**Description:**] The pay-wallet is a startup that provides a secure and convenient way to pay for goods and services online
-              - :grey[**Responsibilities:**] Migrated data application from MSSQL to Oracle database and wrote procedures and triggers following requirements workflow. Wrote scripts and generated test data using Mockaroo. Beside do task manual test and stress test by Postman
-              - :grey[**Tech stack:**] Oracle, Mockaroo, Postman, MSSQL
+              - :grey[**Responsibilities:**]
+
+                - Migrated application data from MSSQL to Oracle and wrote stored procedures and triggers to match workflow requirements
+                - Wrote scripts and generated test data with Mockaroo; Postman testing uncovered 24% of the service's bugs
+              - :grey[**Tech stack:**] Mockaroo, Postman, C#, Winform, MSSQL, Oracle
               """,
              "https://business.paynetvn.com/",
             "http://paynetvn.com/",
