@@ -1,25 +1,29 @@
       Tran Ngoc Tuan | **Software Engineer**  
 Ho Chi Minh city, Viet Nam • [tranngoctuan391@gmail.com](mailto:tranngoctuan391@gmail.com) • [Linkedin](https://www.linkedin.com/in/meotism/) • [Github](https://github.com/meotism) • [Blogs](https://dev.to/meotism) • [Portfolio](https://meotism.streamlit.app/)  
 **SUMMARY**  
-Results-driven Software Engineer with 4+ years of professional experience building scalable backend systems across Healthcare, CRM, Payment, and Technology Solutions domains. Specialized in Python, Go, and cloud-native architectures (GCP, Docker, CI/CD), with a proven track record of migrating billion-record datasets, reducing API response times by 30%, and integrating 5+ third-party services. Adept at designing microservices, optimizing database pipelines (MongoDB, PostgreSQL), and mentoring team members through code reviews and technical documentation.
+Results-driven Software Engineer with 5+ years of professional experience building scalable backend systems across Healthcare, CRM, Payment, and Generative AI domains. Specialized in Python, Go, TypeScript, and cloud-native architectures (GCP, Kubernetes, Docker, CI/CD), with a proven track record of migrating billion-record datasets, reducing API response times by 30%, and running multi-provider AI image/video pipelines in production. Adept at designing microservices, optimizing database pipelines (MongoDB, PostgreSQL, BigQuery), and mentoring team members through code reviews and technical documentation.
 
 **SKILLS**	  
-Programing Languages: Python, Go, C\#	Industries: Healthcare, Payment, CRM, Games, Technology Solutions  
-Frameworks/ Library: Flask, Django, NestJS, Pandas, Scikit-learn, numpy, SQLAlchemy, Requests, Streamlit, Echo, Middleware, Gorm, Goose, Lint, GoValidator, Sentry, Console, Winform, TensorFlow, PyTorch  
+Programing Languages: Python, Go, C\#, TypeScript	Industries: Healthcare, Payment, CRM, Games, Generative AI, Technology Solutions  
+Frameworks/ Library: Flask, Django, NestJS, Next.js, React, Pandas, Scikit-learn, numpy, SQLAlchemy, Requests, Streamlit, Echo, Middleware, Gorm, Goose, Lint, GoValidator, Sentry, Console, Winform, TensorFlow, PyTorch, Polar  
 Database Management Systems: MongoDB, PostgreSQL, MySQL, Oracle, Supabase, Firestore, BigQuery  
 Source control: Git, Github, Gitlab, GitCLI  
 Code structure & architecture: Clean architecture, Monolithic, Microservices  
-Additional Skills: GCP, Cloud Run, Argo-CD, gRPC, Smtp, Firebase, Redis, Crontab, Docker, EC2, S3, REST APIs, bash, Swagger, Unix, SSO, Webhook, Sentry, ORM, mqtt, WSGI, nginx, Consult, Figma, Wordpress, Celery, Monstache, Elasticsearch  
+Additional Skills: GCP, Cloud Run, Cloud Functions, Cloud Tasks, Kubernetes, Argo-CD, GitLab CI, gRPC, Smtp, Firebase, App Check, Redis, Crontab, Docker, EC2, EKS, S3, SES, REST APIs, bash, Swagger, Unix, SSO, Webhook, Sentry, ORM, mqtt, WSGI, nginx, Consult, Figma, Wordpress, Celery, Monstache, Elasticsearch, Telemetry, fal.ai, Vertex AI (Gemini), OpenAI API, RevenueCat, Adjust, MCP, Playwright  
 Soft Skills: Time management, teamwork, business communication, write technical documents
 
 **PROFESSIONAL EXPERIENCE**  
-**Skylink Group / Software Engineer	Technology Solutions / Dec 2025 \- Now**
+**Skylink Group / Software Engineer	[MagicSwap AI](https://magicswapai.com/) / Dec 2025 \- Now**
 
-* Architected and deployed cloud-native microservices on Google Cloud Platform using Cloud Run and Argo-CD for GitOps-based continuous delivery  
-* Developed backend services in Python, Go, and NestJS with PostgreSQL, Redis, Firestore, and BigQuery for real-time data processing and analytics  
-* Designed and implemented gRPC-based inter-service communication across distributed microservices, improving system reliability and performance  
-* Established CI/CD pipelines and containerization workflows with Docker, ensuring automated testing and zero-downtime deployments  
-* Stack: Argo-CD, Google Cloud Run, Docker, GCP, Python, Go, CI/CD, PostgreSQL, Redis, gRPC, Microservices, Git, NestJS, BigQuery, Firestore, RevenueCat, Chart.js, WebSocket
+* Architected and deployed cloud-native services on GCP (Cloud Run, Firebase Cloud Functions) and Kubernetes (on-premise, AWS EKS) with Argo-CD GitOps and GitLab CI; built backend services in Python, TypeScript and NestJS on PostgreSQL, Redis, Firestore and BigQuery, with gRPC-based inter-service communication  
+* Built the multi-provider AI generation pipeline behind the MagicSwap mobile and web apps: multi-step image/video templates across fal.ai, Gemini, OpenAI Images, Kling, Seedance and Higgsfield, governed by a versioned model-catalog contract shared by Cloud Functions, the CMS and an internal Media Tools studio; onboarded 40+ models  
+* Led model migrations ahead of provider shutdowns (Gemini 2.5 Flash Image to 3.1 / 3.1 Lite, gpt-image-1 to GPT Image 2) and compared candidates on cost, runtime, safety-filter fail rate and aspect-ratio support for content-team review  
+* Hardened pipeline reliability and spend: idempotent provider submits to prevent double charging, no-retry rules for invalid-input errors, request tracing, emulator-based CI tests, a multi-provider AI cost ledger and per-user AI quota enforcement  
+* Integrated RevenueCat for mobile and web billing (one webhook per environment, product sync, anonymous-to-registered user merge via Cloud Tasks, trial and credit rules), Adjust attribution events and transactional email on AWS SES; built a market-based Home recommendation service on BigQuery and GA4 data  
+* Developed MagicSwap Hub, an internal BI portal (Next.js, Flask, BigQuery) covering user acquisition, funnel, cohort retention, monetization, ASO and AI cost, with a natural-language "Ask" assistant and an MCP server exposing governed metrics to AI agents  
+* Owned billing and DevOps operations: detected through billing alerts that an SDK credential was exposed via the app, rotated provider keys, rolled out Firebase App Check, renewed certificates, and reduced object storage and CDN cost with dedicated buckets  
+* Self-hosted Wan 2.2 Animate on an on-premise RTX 4090 Kubernetes cluster; presented internal AI tooling to creative and content teams and supported web and mobile teams on sync/async generation flows  
+* Stack: TypeScript, Python, Firebase Cloud Functions, Firestore, BigQuery, Next.js, NestJS, Flask, Django, PostgreSQL, Redis, gRPC, fal.ai, Gemini (Vertex AI), OpenAI Images, RevenueCat, Adjust, GCP, Cloud Run, Cloud Tasks, AWS (EKS, SES), Kubernetes, Argo-CD, GitLab CI, Docker, MCP, Playwright
 
 **Base Business Solutions / Software Engineer	CRM / Mar 2025 \- Dec 2025**
 

@@ -45,7 +45,7 @@ github_logo = '''
 # personal info (for main page) --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 info = {'brief':
               """    
-                Hi, my name's Tuan, aka Meotism. I'm a Software Engineer focused on building scalable and reliable backend systems across Healthcare, Payment, CRM, and Technology Solutions.\
+                Hi, my name's Tuan, aka Meotism. I'm a Software Engineer focused on building scalable and reliable backend systems across Healthcare, Payment, CRM, and Generative AI.\
                     I have been consistently evaluated by those around me as a responsible person who is always committed to self-improvement. \
                       My interests include reading news, IT blogs, and listening to podcasts to stay updated on the latest technologies\
                         and trends happening worldwide, which allows me to quickly adapt to new advancements. \
@@ -62,22 +62,28 @@ info = {'brief':
                   'Webhook', 'Sentry','Redis','Swagger','REST APIs',
                   'EC2', 'S3', 'Smtp', 'Firebase', 'Celery',
                   'GCP', 'Cloud Run', 'Argo-CD', 'NestJS', 'Firestore',
-                  'BigQuery', 'Supabase', 'RevenueCat', 'WebSocket', 'WebRTC']
+                  'BigQuery', 'Supabase', 'RevenueCat', 'WebSocket', 'WebRTC',
+                  'TypeScript', 'Next.js', 'Kubernetes', 'GitLab CI', 'Cloud Functions',
+                  'fal.ai', 'Gemini', 'OpenAI API', 'MCP', 'Playwright']
         }
 # Experience --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 #[[header, subheader, date, location, content, link, link_url], [...], etc.]
 
-Experience = [[":violet[Skylink Group] | Technology Solutions", "Software Engineer",  "Skylink Group",
+Experience = [[":violet[Skylink Group] | MagicSwap AI", "Software Engineer",  "Skylink Group",
               "Dec 2025 – Now", "HCMC, VN",
               """
-              - :grey[**Description:**] Skylink Group provides technology solutions and services
-              - :grey[**Responsibilities:**] I was responsible for architecting and developing cloud-native backend services
+              - :grey[**Description:**] MagicSwap is an AI photo and video editor on iOS, Android and web, built by Skylink Group
+              - :grey[**Responsibilities:**] I am responsible for the AI generation backend, billing integrations, BI tooling and DevOps
 
-                - Architected and deployed cloud-native microservices on Google Cloud Platform using Cloud Run and Argo-CD for GitOps-based continuous delivery
-                - Developed backend services in Python, Go, and NestJS with PostgreSQL, Redis, Firestore, and BigQuery for real-time data processing and analytics
-                - Designed and implemented gRPC-based inter-service communication across distributed microservices, improving system reliability and performance
-                - Established CI/CD pipelines and containerization workflows with Docker, ensuring automated testing and zero-downtime deployments
-              - :grey[**Tech stack:**] Argo-CD, Google Cloud Run, Docker, GCP, Python, Go, CI/CD, PostgreSQL, Redis, gRPC, Microservices, Git, NestJS, BigQuery, Firestore, RevenueCat, Chart.js, WebSocket
+                - Architected and deployed cloud-native services on GCP (Cloud Run, Firebase Cloud Functions) and Kubernetes (on-premise, AWS EKS) with Argo-CD GitOps and GitLab CI; built backend services in Python, TypeScript and NestJS on PostgreSQL, Redis, Firestore and BigQuery, with gRPC-based inter-service communication
+                - Built the multi-provider AI generation pipeline behind the MagicSwap mobile and web apps: multi-step image/video templates across fal.ai, Gemini, OpenAI Images, Kling, Seedance and Higgsfield, governed by a versioned model-catalog contract shared by Cloud Functions, the CMS and an internal Media Tools studio; onboarded 40+ models
+                - Led model migrations ahead of provider shutdowns (Gemini 2.5 Flash Image to 3.1 / 3.1 Lite, gpt-image-1 to GPT Image 2) and compared candidates on cost, runtime, safety-filter fail rate and aspect-ratio support for content-team review
+                - Hardened pipeline reliability and spend: idempotent provider submits to prevent double charging, no-retry rules for invalid-input errors, request tracing, emulator-based CI tests, a multi-provider AI cost ledger and per-user AI quota enforcement
+                - Integrated RevenueCat for mobile and web billing (one webhook per environment, product sync, anonymous-to-registered user merge via Cloud Tasks, trial and credit rules), Adjust attribution events and transactional email on AWS SES; built a market-based Home recommendation service on BigQuery and GA4 data
+                - Developed MagicSwap Hub, an internal BI portal (Next.js, Flask, BigQuery) covering user acquisition, funnel, cohort retention, monetization, ASO and AI cost, with a natural-language "Ask" assistant and an MCP server exposing governed metrics to AI agents
+                - Owned billing and DevOps operations: detected through billing alerts that an SDK credential was exposed via the app, rotated provider keys, rolled out Firebase App Check, renewed certificates, and reduced object storage and CDN cost with dedicated buckets
+                - Self-hosted Wan 2.2 Animate on an on-premise RTX 4090 Kubernetes cluster; presented internal AI tooling to creative and content teams and supported web and mobile teams on sync/async generation flows
+              - :grey[**Tech stack:**] TypeScript, Python, Firebase Cloud Functions, Firestore, BigQuery, Next.js, NestJS, Flask, Django, PostgreSQL, Redis, gRPC, fal.ai, Gemini (Vertex AI), OpenAI Images, RevenueCat, Adjust, GCP, Cloud Run, Cloud Tasks, AWS (EKS, SES), Kubernetes, Argo-CD, GitLab CI, Docker, MCP, Playwright
               """,
             "https://skylink.vn/",
             "https://apps.apple.com/vn/app/magicswap-photo-editor-ai/id6504757719",
