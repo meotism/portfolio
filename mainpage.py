@@ -63,7 +63,7 @@ with body:
 
 
     with col3:
-        st.image("assets/avt.jpg", width=360)
+        st.image("assets/avt.jpg", use_column_width=True)  # full-res: width=360 made Streamlit downscale to 360px (blurry on retina)
 
     # skills --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
     st.subheader("My :blue[skills] ⚒️",divider='rainbow') #,divider='rainbow'
