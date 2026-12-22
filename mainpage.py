@@ -31,7 +31,13 @@ with body:
         st.markdown(f"###### 😄 Full name: {info['fullname']}")
         st.markdown(f"###### 👉 Graduated at: {info['study']}")
         st.markdown(f"###### 📍 Location: {info['location']}")
-        st.markdown(f"###### 📸 Interest: {info['interest']}")
+        channel_icons = "".join(
+            f'<a href="{url}" target="_blank" rel="noopener noreferrer" title="{name}" '
+            f'style="color:{color}; text-decoration:none; margin-left:6px; font-size:1.15em;"><i class="{icon}"></i></a>'
+            for name, icon, color, url in info['channels'])
+        st.markdown('<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">\n\n'
+                    f"###### 📸 Interest: {info['interest'].format(channels=channel_icons)}",
+                    unsafe_allow_html=True)
         st.markdown(f"###### 👀 Linkedin: {linkedin_link}")
         
         # with open("assets/resume.pdf", "rb") as file:
