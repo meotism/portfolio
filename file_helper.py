@@ -45,17 +45,17 @@ github_logo = '''
 # personal info (for main page) --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 info = {'brief':
               """    
-                Hi, my name's Tuan, aka Meotism. I'm a Software Engineer focused on building scalable and reliable backend systems across Healthcare, Payment, CRM, and Generative AI.\
-                    I have been consistently evaluated by those around me as a responsible person who is always committed to self-improvement. \
-                      My interests include reading news, IT blogs, and listening to podcasts to stay updated on the latest technologies\
-                        and trends happening worldwide, which allows me to quickly adapt to new advancements. \
-                          Additionally, I have written blogs at [Dev Community](https://dev.to/meotism)
+                I'm Tuan (Brian Tran), a Software Engineer with 5+ years of experience designing and running backend systems \
+                    in Generative AI, Healthcare, CRM, and Payments. At Skylink Group I build the backend for MagicSwap, an AI photo \
+                      and video editing app, covering multi-provider generation pipelines, subscription billing, analytics, and CI/CD on GCP and Kubernetes. \
+                        I care about systems that are reliable in production, code that teammates can maintain, and results that can be measured. \
+                          I keep up with the field through engineering blogs and podcasts, and I share what I learn on [Dev Community](https://dev.to/meotism).
               """,
         "title":"Software Developer",
         'fullname':'Tran Ngoc Tuan', 
         'study':'Ho Chi Minh City University of Science',
         'location':'HCMC, VietNam',
-        'interest':'Reading news, books, and IT blogs along with cooking and playing sports such as badminton, football, ping pong, etc',
+        'interest':'Creating videos for my channel, Meotism Studio ([TikTok](https://www.tiktok.com/@meotism) · [Instagram](https://www.instagram.com/meotism/) · [YouTube](https://www.youtube.com/channel/UCVw6he7h2-Nm__3lTPPouUQ)); reading tech blogs and books; cooking; and playing badminton, football, and ping pong',
         'skills':['Python', 'Go', 'C#', 'TypeScript', 'Flask', 'Django', 'NestJS', 'Next.js', 'React', 'Echo',
                    'SQLAlchemy', 'Celery', 'Pandas', 'Streamlit', 'MongoDB', 'PostgreSQL', 'MySQL', 'Oracle',
                    'Supabase', 'Firestore', 'BigQuery', 'Redis', 'Elasticsearch', 'GCP', 'Cloud Run',
