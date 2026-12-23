@@ -57,6 +57,7 @@ Soft Skills: Time management, teamwork, business communication, technical docume
 [**University of Science**](https://en.hcmus.edu.vn/) **/ Bachelor of Engineering, Major in Information System**	2018 \- 2022
 
 **CERTIFICATIONS & AWARDS**  
+[IBM Artificial Intelligence Fundamentals](https://www.credly.com/badges/3eb302a6-0853-4426-a9e7-aeeea4fb25ae)	IBM SkillsBuild | Dec 2026  
 [Introduction to CIP](https://learn.opswatacademy.com/certificate/PmQotNbt5w)	OPSWAT Academy | May 2026  
 [MongoDB Schema Design Optimization Skill Badge](https://www.credly.com/badges/e0d5028c-052f-4233-a8f1-f07c75f2c4dd)	MongoDB | Apr 2025  
 [From Relational Model (SQL) to MongoDB's Document Model](https://www.credly.com/badges/d74de94a-1159-4fa0-ba3c-2f16f3760626)	MongoDB | Apr 2025  

@@ -201,6 +201,8 @@ Projects = {  1: [":orange[Tam Phong] | Industrial Piping Corporate Website",
 # Certifications --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 # [[name, issuer, date, verify_link, extra], ...]  -- extra is optional detail line, "" if none
 Certifications = [
+    ["IBM Artificial Intelligence Fundamentals", "IBM SkillsBuild", "Dec 2026",
+     "https://www.credly.com/badges/3eb302a6-0853-4426-a9e7-aeeea4fb25ae", ""],
     ["Introduction to CIP", "OPSWAT Academy", "May 2026",
      "https://learn.opswatacademy.com/certificate/PmQotNbt5w",
      ":grey[Skills: Critical Infrastructure Protection · Credential ID PmQotNbt5w · Expires May 2027]"],
