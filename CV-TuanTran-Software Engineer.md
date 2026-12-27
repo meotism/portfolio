@@ -66,10 +66,11 @@ Soft Skills: Time management, teamwork, business communication, technical docume
 [VNU-EPT](https://www.etcvnu.edu.vn/en): B1.2	VietNam National University | May 2022  
 **PROJECTS**
 
-Quan Ly Chi Tieu | Smart Group Expense Management (Next.js, React, TypeScript, Tailwind CSS, Supabase, Upstash Redis, Recharts, Zod, Nodemailer, Playwright, Zalo Bot)	[Website](https://quan-ly-chi-tieu-xi.vercel.app/)  
+Quan Ly Chi Tieu | Group Expense App with AI Receipt Scanning (Next.js, React, TypeScript, Supabase, Upstash Redis, Gemini, Zod, Playwright, Zalo Bot)	[Website](https://quan-ly-chi-tieu-xi.vercel.app/)  
+Receipt photo to structured JSON, confirmed by the user before saving. Evaluated on 40 receipt photos, plus 16 blurred ones held out for testing; every misread in the blurred set was flagged for review  
+Meotism Studio | AI Short-Video Production Pipeline (Python, Playwright, FFmpeg)	[Instagram](https://www.instagram.com/meotism/)  
+Scripting, clip checks, rendering, scheduling and reporting across 4 platforms. 100+ videos published; top reel 144K views  
 F&B Multi-channel | Multi-channel Food & Beverage Order Management (JavaScript, TypeScript, PLpgSQL, Supabase, Vercel Cron, Playwright, Service Workers)	[Website](https://meotism.github.io/F-B-multi-channel/) | [GitHub](https://github.com/meotism/F-B-multi-channel)  
-Thư Viện Môi Trường | Environmental Information Portal (WordPress, PHP, DNS, cPanel)	[Website](https://thuvienmoitruong.vn/)  
-Tam Phong LTD | Freelance Website (HTML5, CSS3, JavaScript, OSM, SEO)	[Website](https://tamphongltd.vn/)  
 Bomb IT 3D | Interactive 3D Game Demo (JavaScript, Three.js, WebGL)	[Website](https://meotism.github.io/Three.js/) | [GitHub](https://github.com/meotism/Three.js)  
 Cap cuu cuu ho | Simulation SOS Emergency Vietnam map system (Python, Flask, OSM, Google S2) 	[Website](https://meotism.github.io/Cap-cuu-cuu-ho/) | [GitHub](https://github.com/meotism/Cap-cuu-cuu-ho)  
 Chatbot’s Phi | Chatbot assistant website (Python, Streamlit, Hugging Face, SpeechRecognition)	[Website](https://phi-chatbot.streamlit.app/) | [GitHub](https://github.com/meotism/chatbot/blob/main/streamlit_app.py)

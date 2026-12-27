@@ -40,6 +40,14 @@ with body:
     with col2:
         st.link_button("Go to :red[Website]", "https://quan-ly-chi-tieu-xi.vercel.app/")
 
+    # Meotism Studio - AI short-video pipeline
+    project_component(Projects[13][0], Projects[13][1])
+    col1, col2 = st.columns([1, 1])
+    with col1:
+        pass
+    with col2:
+        st.link_button("Go to :violet[Instagram]", "https://www.instagram.com/meotism/")
+
     # F&B Multi-channel
     project_component(Projects[4][0], Projects[4][1])
     col1, col2 = st.columns([1, 1])

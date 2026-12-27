@@ -142,19 +142,17 @@ CERTIFICATIONS = [('IBM Artificial Intelligence Fundamentals',
   'Mar 2023'),
  ('VNU-EPT: B1.2', 'https://www.etcvnu.edu.vn/en', 'VietNam National University', 'May 2022')]
 
-PROJECTS = [('Quan Ly Chi Tieu | Smart Group Expense Management',
-  '(Next.js, React, TypeScript, Tailwind CSS, Supabase, Upstash Redis, Recharts, Zod, Nodemailer, '
-  'Playwright, Zalo Bot)',
-  [('Website', 'https://quan-ly-chi-tieu-xi.vercel.app/')]),
+PROJECTS = [('Quan Ly Chi Tieu | Group Expense App with AI Receipt Scanning',
+  '(Next.js, React, TypeScript, Supabase, Upstash Redis, Gemini, Zod, Playwright, Zalo Bot)',
+  [('Website', 'https://quan-ly-chi-tieu-xi.vercel.app/')],
+  'Receipt photo to structured JSON, confirmed by the user before saving. Evaluated on 40 receipt photos, plus 16 blurred ones held out for testing; every misread in the blurred set was flagged for review'),
+ ('Meotism Studio | AI Short-Video Production Pipeline',
+  '(Python, Playwright, FFmpeg)',
+  [('Instagram', 'https://www.instagram.com/meotism/')],
+  'Scripting, clip checks, rendering, scheduling and reporting across 4 platforms. 100+ videos published; top reel 144K views'),
  ('Bomb IT 3D | Interactive 3D Game Demo',
   '(JavaScript, Three.js, WebGL)',
   [('Website', 'https://meotism.github.io/Three.js/'), ('GitHub', 'https://github.com/meotism/Three.js')]),
- ('Tam Phong LTD | Freelance Website',
-  '(HTML5, CSS3, JavaScript, OSM, SEO)',
-  [('Website', 'https://tamphongltd.vn/')]),
- ('Thư Viện Môi Trường | Environmental Information Portal',
-  '(WordPress, PHP, DNS, cPanel)',
-  [('Website', 'https://thuvienmoitruong.vn/')]),
  ('F&amp;B Multi-channel | Multi-channel Food &amp; Beverage Order Management',
   '(JavaScript, TypeScript, PLpgSQL, Supabase, Vercel Cron, Playwright, Service Workers)',
   [('Website', 'https://meotism.github.io/F-B-multi-channel/'),
@@ -372,7 +370,7 @@ def build_certifications_html():
 
 def build_projects_html():
     lines = []
-    for name, tech, links in PROJECTS:
+    for name, tech, links, *detail in PROJECTS:
         link_parts = [f'<a href="{url}">{text}</a>' for text, url in links]
         links_html = " | ".join(link_parts)
         lines.append(
@@ -380,6 +378,7 @@ def build_projects_html():
             f'<div class="project-left"><span class="project-name-bold">{name}</span> {tech}</div>'
             f'<div class="project-links">{links_html}</div>'
             f"</div>"
+            + "".join(f"<div>{d}</div>" for d in detail)
         )
     return "\n".join(lines)
 

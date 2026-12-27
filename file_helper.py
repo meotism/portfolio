@@ -156,9 +156,11 @@ Projects = {  1: [":orange[Tam Phong] | Industrial Piping Corporate Website",
                   """
              :grey[**Tech stack:**] WordPress, PHP, DNS, cpanel, design UI/content
               """],
-              3: [":red[Quan Ly Chi Tieu] | Smart Group Expense Management Web App",
+              3: [":red[Quan Ly Chi Tieu] | Group Expense App with AI Receipt Scanning",
                   """
-             :grey[**Tech stack:**] Next.js, React, TypeScript, Tailwind CSS, Supabase, Upstash Redis, Recharts, Zod, Nodemailer, Playwright, Zalo Bot
+             Receipt photo to structured JSON, confirmed by the user before saving. Evaluated on 40 receipt photos, plus 16 blurred ones held out for testing; every misread in the blurred set was flagged for review
+
+             :grey[**Tech stack:**] Next.js, React, TypeScript, Tailwind CSS, Supabase, Upstash Redis, Gemini, Recharts, Zod, Nodemailer, Playwright, Zalo Bot
               """],
               4: [":green[F&B Multi-channel] | Multi-channel Food & Beverage Order Management",
                   """
@@ -195,6 +197,12 @@ Projects = {  1: [":orange[Tam Phong] | Industrial Piping Corporate Website",
               12:[':blue[Meotism] | My portfolio',
             """
             :grey[**Tech stack:**] Python, Streamlit, html, css
+            """],
+              13:[":violet[Meotism Studio] | AI Short-Video Production Pipeline",
+            """
+             Scripting, clip checks, rendering, scheduling and reporting across 4 platforms. 100+ videos published; top reel 144K views
+
+             :grey[**Tech stack:**] Python, Playwright, FFmpeg
             """]
             }
               

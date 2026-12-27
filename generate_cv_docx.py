@@ -137,23 +137,20 @@ CERTIFICATIONS = [('IBM Artificial Intelligence Fundamentals',
  ('VNU-EPT: B1.2', 'https://www.etcvnu.edu.vn/en', 'VietNam National University | May 2022')]
 
 PROJECTS = [{'name': 'Quan Ly Chi Tieu',
-  'desc': 'Smart Group Expense Management',
-  'tech': '(Next.js, React, TypeScript, Tailwind CSS, Supabase, Upstash Redis, Recharts, Zod, Nodemailer, '
-          'Playwright, Zalo Bot)',
-  'links': [('Website', 'https://quan-ly-chi-tieu-xi.vercel.app/')]},
+  'desc': 'Group Expense App with AI Receipt Scanning',
+  'tech': '(Next.js, React, TypeScript, Supabase, Upstash Redis, Gemini, Zod, Playwright, Zalo Bot)',
+  'links': [('Website', 'https://quan-ly-chi-tieu-xi.vercel.app/')],
+  'detail': 'Receipt photo to structured JSON, confirmed by the user before saving. Evaluated on 40 receipt photos, plus 16 blurred ones held out for testing; every misread in the blurred set was flagged for review'},
+ {'name': 'Meotism Studio',
+  'desc': 'AI Short-Video Production Pipeline',
+  'tech': '(Python, Playwright, FFmpeg)',
+  'links': [('Instagram', 'https://www.instagram.com/meotism/')],
+  'detail': 'Scripting, clip checks, rendering, scheduling and reporting across 4 platforms. 100+ videos published; top reel 144K views'},
  {'name': 'Bomb IT 3D',
   'desc': 'Interactive 3D Game Demo',
   'tech': '(JavaScript, Three.js, WebGL)',
   'links': [('Website', 'https://meotism.github.io/Three.js/'),
             ('GitHub', 'https://github.com/meotism/Three.js')]},
- {'name': 'Tam Phong LTD',
-  'desc': 'Freelance Website',
-  'tech': '(HTML5, CSS3, JavaScript, OSM, SEO)',
-  'links': [('Website', 'https://tamphongltd.vn/')]},
- {'name': 'Thư Viện Môi Trường',
-  'desc': 'Environmental Information Portal',
-  'tech': '(WordPress, PHP, DNS, cPanel)',
-  'links': [('Website', 'https://thuvienmoitruong.vn/')]},
  {'name': 'F&B Multi-channel',
   'desc': 'Multi-channel Food & Beverage Order Management',
   'tech': '(JavaScript, TypeScript, PLpgSQL, Supabase, Vercel Cron, Playwright, Service Workers)',
@@ -422,6 +419,11 @@ def generate_docx(output_path):
                 set_run_font(sep, size=BODY_SIZE)
             add_hyperlink(p, link_text, link_url, font_size=BODY_SIZE)
 
+        if proj.get("detail"):
+            p = doc.add_paragraph()
+            p.paragraph_format.space_before = Pt(1)
+            p.paragraph_format.space_after = Pt(1)
+            set_run_font(p.add_run(proj["detail"]), size=BODY_SIZE)
 
     # Save
     doc.save(output_path)
