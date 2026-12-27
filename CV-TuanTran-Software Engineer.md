@@ -67,7 +67,7 @@ Soft Skills: Time management, teamwork, business communication, technical docume
 **PROJECTS**
 
 Quan Ly Chi Tieu | Group Expense App with AI Receipt Scanning (Next.js, React, TypeScript, Supabase, Upstash Redis, Gemini, Zod, Playwright, Zalo Bot)	[Website](https://quan-ly-chi-tieu-xi.vercel.app/)  
-Receipt photo to JSON, user-confirmed. Tested on 40 photos plus 16 held-out blurred ones, where every misread was flagged  
+Turns receipt photos into structured data and flags doubtful values for user review; evaluated on 40 receipt photos  
 Meotism Studio | AI Short-Video Production Pipeline (Python, Playwright, FFmpeg)	[Instagram](https://www.instagram.com/meotism/)  
 Scripting, clip checks, rendering, scheduling and reporting across 4 platforms. 100+ videos published; top reel 144K views  
 Thư Viện Môi Trường | Environmental Information Portal (WordPress, PHP, DNS, cPanel)	[Website](https://thuvienmoitruong.vn/)  

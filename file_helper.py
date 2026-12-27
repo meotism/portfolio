@@ -158,7 +158,7 @@ Projects = {  1: [":orange[Tam Phong] | Industrial Piping Corporate Website",
               """],
               3: [":red[Quan Ly Chi Tieu] | Group Expense App with AI Receipt Scanning",
                   """
-             Receipt photo to JSON, user-confirmed. Tested on 40 photos plus 16 held-out blurred ones, where every misread was flagged
+             Turns receipt photos into structured data and flags doubtful values for user review; evaluated on 40 receipt photos
 
              :grey[**Tech stack:**] Next.js, React, TypeScript, Tailwind CSS, Supabase, Upstash Redis, Gemini, Recharts, Zod, Nodemailer, Playwright, Zalo Bot
               """],
