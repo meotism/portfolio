@@ -71,6 +71,6 @@ Receipt photo to JSON, user-confirmed. Tested on 40 photos plus 16 held-out blur
 Meotism Studio | AI Short-Video Production Pipeline (Python, Playwright, FFmpeg)	[Instagram](https://www.instagram.com/meotism/)  
 Scripting, clip checks, rendering, scheduling and reporting across 4 platforms. 100+ videos published; top reel 144K views  
 Thư Viện Môi Trường | Environmental Information Portal (WordPress, PHP, DNS, cPanel)	[Website](https://thuvienmoitruong.vn/)  
-F&B Multi-channel | Multi-channel Food & Beverage Order Management (JavaScript, TypeScript, PLpgSQL, Supabase, Vercel Cron, Playwright, Service Workers)	[Website](https://meotism.github.io/F-B-multi-channel/) | [GitHub](https://github.com/meotism/F-B-multi-channel)  
+Tam Phong LTD | Freelance Website (HTML5, CSS3, JavaScript, OSM, SEO)	[Website](https://tamphongltd.vn/)  
 Bomb IT 3D | Interactive 3D Game Demo (JavaScript, Three.js, WebGL)	[Website](https://meotism.github.io/Three.js/) | [GitHub](https://github.com/meotism/Three.js)  
 Cap cuu cuu ho | Simulation SOS Emergency Vietnam map system (Python, Flask, OSM, Google S2) 	[Website](https://meotism.github.io/Cap-cuu-cuu-ho/) | [GitHub](https://github.com/meotism/Cap-cuu-cuu-ho)  
